@@ -1,0 +1,21 @@
+Candidate,Match_Score_%,Skills_Matched,Skills,Status
+Arjun Nair,60.2,4,"SQL, Excel, Power BI, Tableau",SELECTED ✅
+Sneha Patel,57.6,5,"Python, SQL, Excel, Power BI, Tableau",SELECTED ✅
+Sunitha Barik,57.5,6,"Python, SQL, Excel, Power BI, Pandas, Statistics",SELECTED ✅
+Ishita Jain,49.3,6,"Python, SQL, Excel, Power BI, Pandas, Statistics",REJECTED ❌
+Karan Joshi,43.4,7,"Python, SQL, Excel, Power BI, Pandas, Statistics, Tableau",REJECTED ❌
+Kavita Reddy,38.7,5,"Python, SQL, Excel, Power BI, Statistics",REJECTED ❌
+Vikash Singh,38.7,5,"Python, SQL, Excel, Power BI, Pandas",REJECTED ❌
+Aditya Rao,37.4,3,"SQL, Excel, Power BI",REJECTED ❌
+Meera Pillai,37.3,7,"Python, SQL, Excel, Power BI, Pandas, Statistics, Tableau",REJECTED ❌
+Priya Verma,30.4,6,"Python, SQL, Excel, Power BI, Pandas, Statistics",REJECTED ❌
+Divya Rao,24.1,4,"Python, SQL, Pandas, Statistics",REJECTED ❌
+Neha Sharma,23.7,3,"Python, SQL, Excel",REJECTED ❌
+Anjali Gupta,16.2,3,"SQL, Excel, Power BI",REJECTED ❌
+Manish Yadav,15.0,3,"Python, SQL, Excel",REJECTED ❌
+Ravi Teja,7.0,2,"SQL, Excel",REJECTED ❌
+Suresh Kumar,6.7,1,Python,REJECTED ❌
+Rohan Mehta,2.3,1,Python,REJECTED ❌
+Amit Kumar,2.2,1,Excel,REJECTED ❌
+Pooja Singh,2.2,1,Excel,REJECTED ❌
+Rahul Sharma,0.0,0,,REJECTED ❌
